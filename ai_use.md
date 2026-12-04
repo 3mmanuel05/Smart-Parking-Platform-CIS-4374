@@ -1,126 +1,98 @@
-**AI Usage Disclosure**
+**\*\*AI Usage Disclosure\*\***
 
 
 
-**CIS 4374**
+**\*\*CIS 4374\*\***
 
 
 
-**Tool: ChatGPT Pro**
+**\*\*Tool: ChatGPT Pro\*\***
 
 
 
-**WHAT IT WAS USED FOR:**
+**\*\*WHAT IT WAS USED FOR:\*\***
 
-I used ChatGPT to help me review and understand the requirements for the final homework assignment. I provided the lecture slides, lecture transcript, notes, and my latest Smart Parking Platform project document so that the AI could compare my current work against the assignment requirements. It helped me identify which parts of the project were already complete, which sections needed to be updated, and what new content still needed to be added.
 
 
+I used ChatGPT during the final review of my Smart Parking Platform project to help identify any remaining inconsistencies and missing requirements before submission.
 
-I also used ChatGPT to review the consistency of my project document. This included checking whether the project scope, SRS, WBS, Scrum planning, risks, cost plan, stakeholder sections, charters, and project closure report aligned with each other. The AI pointed out areas that were outdated after I decided to treat the project as fully completed, especially the Scrum Planning and Project Closure Report sections.
 
 
+One of the main changes was adding the Notifications and Alerts requirement. I used ChatGPT to help determine where this new requirement needed to appear throughout the project. This included the functional requirements, driver use cases, Work Breakdown Structure, story point estimation, Gantt chart, and Scrum board. I then updated the project so that the new notification tasks were included consistently across these sections.
 
-For the Scrum section, I used ChatGPT to help organize the remaining backlog items into Sprint 3 and Sprint 4 and to help update the descriptions for all completed sprints. I also used it to help revise the Product Backlog section so it reflected that all 48 work items had been completed.
 
 
+I also used ChatGPT to review the formatting of my final document. It helped me determine how figure and table captions should be formatted, including how to label screenshots of Excel tables such as the Resource Plan, Cost Plan, Monthly Cash Flow, and RACI Matrix.
 
-The main new section for this homework was the Maintenance Contract Proposal. I used ChatGPT to explain what a maintenance contract normally includes and to help organize the section into areas such as purpose, maintenance services, monitoring and support, service and legal expectations, contract duration and renewal, and contract cost. It also helped me think through a realistic two-year contract structure and a proposed maintenance cost based on the original development budget.
 
 
+ChatGPT also helped me organize and format the References section for the outside sources I used throughout the project, including ParkHouston, ParkMobile, SpotHero, ParkWhiz, Trustpilot, and the example SRS document I referenced from GitHub.
 
-Finally, I used ChatGPT to help create a short video script that highlights the changes made for this homework.
 
 
+Finally, I provided my latest final draft to ChatGPT so it could review the document for consistency, spelling, grammar, outdated information, and formatting issues before submission. It identified several small corrections, including updating an outdated backlog total and fixing minor wording and spelling errors.
 
-**PROMPTS USED:**
 
 
+**\*\*PROMPTS USED:\*\***
 
-"Can you analyze my latest document copy for any inconsistencies is the latest copy"
 
 
+* "now adding notifications, where all am i going to need to add or edit when i put that and where am i putting 10. notifications"
 
-"so lets start with the project acquisition. where will that be located"
 
 
+* "for the WBS would that be 6?"
 
-"what is usually in a project acquisition and can you give me an example"
 
 
+* "i am currently editing my gantt chart now, what do you think"
 
-"Software Corp saw a potential opportunity in the parking facility market and wanted to use this opporunity to fix mistakes other parking companies already make to help them stand out as the number one choice for a parking application, do you think that works?"
 
 
+* "how should it be colored, just want to double check with you"
 
-"Can you look over my scrum and help me complete it"
 
 
+* "okay i have updated my gantt, i should also update my scrum board correct?"
 
-"sprint 2 update"
 
 
+* "those would go under reporting right"
 
-"sprint 3"
 
 
+* "when formatting references for a document like this what is the specific format used for them"
 
-"sprint 4"
 
 
+* "can you show me an example me a reference list"
 
-"Cool what do you think is next"
 
 
+* "now just the image and table captions correct? how would a professional document usually format the image and table captions"
 
-"could you take a look over the entire document again to see that everything lines up and there are no inconsistencies or nothing that doesn't make sense"
 
 
+* "what do you think of my captions and table labels"
 
-"Can you help me update section 9"
 
 
+* "this is my final and latest draft. could you take a look over it for me please. ensure everything makes sense, all matches up, looks good"
 
-"before moving on could you explain to me what the maintenance contract proposal is and what does it need to contain or explain"
 
 
+**\*\*WHAT I KEPT VS. WHAT I CHANGED:\*\***
 
-"now in terms of maintenance services what should we think about?"
 
 
+I kept the suggestions that helped improve consistency between the different project sections, especially the placement of the Notifications and Alerts requirement and the formatting of captions and references.
 
-"what should be explained in the monitoring and support section"
 
 
+I made the actual changes to the document myself, including adding the new notification requirement, updating the WBS, Gantt chart, story point table, and Scrum board. I also chose how the new tasks would be scheduled and formatted within the project.
 
-"service and legal expectaitions section? could you explain what needs to go into this"
 
 
-
-"Contract Duration and Cost. for contracts, would this be yearly contracxts like we'll cover your first two years for x amount or and then increase/decrease based off of \_\_\_\_\_\_ type of contract or more of a monthly contract, annual contract? how do crontracts liek these tend to work for real orgs"
-
-
-
-"what do you think would be a good realistic cost for a 2 year support contract for this platform going based off of my budge that was used to first develop it"
-
-
-
-"i think section 9 is done. does that check off everything needed for this assignemnt"
-
-
-
-"can you look over my document once more"
-
-
-
-**WHAT I KEPT VS. WHAT I CHANGED:**
-
-I kept the overall organization and several wording suggestions provided by ChatGPT when they matched the direction of my project and assignment requirements. This included the structure for the Project Acquisition section, the updated Scrum summaries, and the organization of the Maintenance Contract Proposal.
-
-
-
-I still made changes throughout the document based on how I wanted the project to be presented. I decided to treat all four sprints and the full application as completed, reorganized the Trello board, and selected which backlog items would be placed into Sprint 3 and Sprint 4. I also chose the two-year maintenance contract approach and decided that pricing should be reviewed before renewal based on the future performance and needs of the platform.
-
-
-
-For the maintenance contract, I used ChatGPT's explanations and examples to understand what should be included, but I adjusted the wording, section layout, and formatting to match the rest of my project document. I also revised several sentences when I felt they were too long or did not match my writing style. The final document was reviewed and edited by me before submission.
+For the final review, I used ChatGPT's feedback to identify small errors and inconsistencies, but I decided which corrections to make and reviewed the final document myself before submission.
 
